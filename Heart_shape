@@ -1,0 +1,18 @@
+# This is the program for a heart shape using turtle
+import turtle
+t=turtle.Turtle()
+turtle.title("heart shape")
+w=turtle.Screen()
+w.bgcolor("black")
+t.color("yellow")
+t.begin_fill()
+t.fillcolor("red")
+t.left(140)
+t.forward(180)
+t.circle(-90,200)
+t.setheading(60)
+t.circle(-90,200)
+t.forward(180)
+t.end_fill()
+t.hideturtle()
+
